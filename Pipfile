@@ -1,0 +1,19 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+pandas = "~=2.3.3"
+numpy = "~=2.2.6"
+pandas-ta = "~=0.4.71b0"
+matplotlib = "~=3.10.7"
+seaborn = "~=0.13.2"
+plotly = "~=6.5.0"
+nbformat = "~=5.10.4"
+
+[dev-packages]
+ipykernel = "*"
+
+[requires]
+python_version = "3.13"

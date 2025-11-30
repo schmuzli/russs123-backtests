@@ -49,3 +49,4 @@ result.csv
 
 # Ignore any plots
 *.png
+Pipfile.lock
